@@ -186,6 +186,18 @@ main {
   list-style: disc;
 }
 
+.inline-mark {
+  display: inline;
+  height: 21px;
+  vertical-align: -5px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .inline-mark-mono {
+    filter: invert(1);
+  }
+}
+
 .hero-image {
   width: 300px;
   height: 375px;
