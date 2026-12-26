@@ -3,7 +3,7 @@
 Personal site of Siddhant Bharadwaj, written in plain HTML and CSS with no build step.
 
 - `index.html`: homepage
-- `other-publications/`: papers outside the current research focus
+- `other-publications/`: papers not listed on the homepage
 - `writing/`: redirect to the writing section of the homepage
 - `style.css`: styles for all pages
 
